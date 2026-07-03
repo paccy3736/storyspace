@@ -7,7 +7,7 @@ export default defineConfig({
   server: {
     proxy: {
       '/api': {
-        target: 'https://sms-express-app-1-production.up.railway.app',
+        target: 'https://sms-express-app-1-production-a843.up.railway.app',
         changeOrigin: true,
         secure: true,
       },
